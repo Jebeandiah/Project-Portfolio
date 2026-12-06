@@ -7,4 +7,4 @@
 *  [Clash Royale Matchup Predictor](https://github.com/Jebeandiah/Clash-Royale-Draft-Picker)
 *  [Valorant Personal Performance Analytics Website](https://goodvalotracker.vercel.app/player/Jebeandiah/JEB)
 * [FPGA/ESW Course](https://jebeandiah.github.io/hmc-e155-portfolio/labs.html)
-* [Magnetic Levitator](https://jebeandiah.github.io/hmc-e155-portfolio/labs.html](https://github.com/ENGR155/macroprocessors)
+* [Magnetic Levitator](https://github.com/ENGR155/macroprocessors)
