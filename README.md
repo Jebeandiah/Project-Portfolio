@@ -1,4 +1,4 @@
-[NEW PORTFOLIO](https://github.com/Jebeandiah/Portfolio)
+[NEW PORTFOLIO](https://jebeandiah.github.io/Portfolio/)
 
 
 # Project-Portfolio
